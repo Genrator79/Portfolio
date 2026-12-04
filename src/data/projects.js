@@ -1,0 +1,72 @@
+export const projects = [
+  {
+    id: 1,
+    title: "InterBit - AI Powered Interview Platform",
+    description:
+      "Scalable full-stack AI interview platform with Gemini AI question generation & evaluation, JWT/RBAC conflict-safe mentor booking, and real-time voice interviews.",
+    image: "/projects/project1.png",
+    tags: [
+      "Next.js 15",
+      "Express 5",
+      "Prisma",
+      "PostgreSQL",
+      "Gemini AI",
+      "Vercel AI SDK",
+      "Zod",
+      "Vapi",
+      "Deepgram",
+      "ElevenLabs",
+    ],
+    demoUrl: "https://interbit-frontend.onrender.com/",
+    githubUrl: "https://github.com/Genrator79/InterBit",
+  },
+  {
+    id: 2,
+    title: "E-Commerce Platform",
+    description:
+      "Full-stack MERN e-commerce platform featuring product variants, persistent cart and wishlist, loyalty-points checkout, promo codes, order management, and admin analytics.",
+    image: "/projects/ecommerce.jpg",
+    tags: [
+      "React",
+      "TypeScript",
+      "Vite",
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "Tailwind CSS",
+      "Zustand",
+      "Cloudinary",
+    ],
+    demoUrl: "https://mern-ecommerse-2026-aggregated.vercel.app",
+    githubUrl: "https://github.com/Genrator79/Mern_Ecommerse_2026-aggregated-",
+  },
+  {
+    id: 3,
+    title: "nstBuddy",
+    description:
+      "Student learning platform with 300K+ visits and a 2,000+ question bank built with 30+ contributors, featuring study groups, leaderboards, 64 REST endpoints, and Firebase auth.",
+    image: "/projects/project3.png",
+    tags: [
+      "React 19",
+      "Vite",
+      "Tailwind CSS",
+      "Node.js",
+      "Express",
+      "PostgreSQL",
+      "Prisma",
+      "Firebase",
+    ],
+    demoUrl: "https://nstbuddy.tech",
+    githubUrl: "https://github.com/CODERNSINGH/update-nstBuddy/tree/main",
+  },
+  {
+    id: 4,
+    title: "Eventra",
+    description:
+      "Event management platform where users can discover and register for upcoming events, while admins can create and manage event listings.",
+    image: "/projects/project2.png",
+    tags: ["React", "Node.js", "Express", "MongoDB", "Tailwind CSS", "JWT"],
+    demoUrl: "https://eventra-5j2m.onrender.com/",
+    githubUrl: "https://github.com/Genrator79/Eventra",
+  },
+];

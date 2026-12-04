@@ -51,14 +51,23 @@ export const ContactSection = () => {
 
             {/* Email */}
             <div className="flex items-center gap-4">
-              <div className="p-3 rounded-full bg-primary/10">
+              <div className="p-3 rounded-full bg-primary/10 shrink-0">
                 <MailIcon className="h-6 w-6 text-primary" />
               </div>
-              <div>
+              <div className="text-left min-w-0">
                 <p className="text-sm text-muted-foreground">Email</p>
-                <p className="font-medium">
+                <a
+                  href="mailto:abhijeet.professional.work@gmail.com"
+                  className="font-medium block truncate hover:text-primary transition-colors"
+                >
                   abhijeet.professional.work@gmail.com
-                </p>
+                </a>
+                <a
+                  href="mailto:abhijeet.kumar2024@nst.rishihood.edu.in"
+                  className="text-sm text-muted-foreground block truncate hover:text-primary transition-colors"
+                >
+                  abhijeet.kumar2024@nst.rishihood.edu.in
+                </a>
               </div>
             </div>
 

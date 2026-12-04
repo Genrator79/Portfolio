@@ -16,19 +16,17 @@ export const AboutSection = () => {
             </h3>
 
             <p className="text-muted-foreground">
-              Currently pursuing a B.Tech in Computer Science and Artificial Intelligence at
-              Newton School of Technology, Rishihood University. I focus on building scalable,
-              production-ready web applications with a strong foundation in data structures,
-              algorithms, and modern software engineering practices.
-
+              Currently pursuing a B.Tech in Computer Science and Artificial Intelligence
+              (2024–2028, CGPA: 7.9/10.0) at Newton School of Technology, Rishihood University.
+              I focus on building scalable, production-ready web applications with a strong
+              foundation in data structures, algorithms, and modern software engineering practices.
             </p>
 
             <p className="text-muted-foreground">
-              I’m deeply passionate about working on cutting-edge technologies using Machine
-              Learning and Deep Learning to build intelligent systems. I enjoy exploring how
-              data-driven models can enhance real-world applications, and I aim to combine
-              strong software engineering with advanced ML/DL techniques to create impactful,
-              future-ready solutions.
+              I’m deeply passionate about Machine Learning, Deep Learning, and Generative AI—working
+              with RAG, LangChain, LangGraph, PyTorch, TensorFlow, and Hugging Face to build
+              intelligent systems. I aim to combine strong full-stack engineering with advanced
+              AI/LLM techniques to create impactful, future-ready solutions.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 pt-4 justify-center">
@@ -60,10 +58,10 @@ export const AboutSection = () => {
                   <User className="h-6 w-6 text-primary" />
                 </div>
                 <div className="text-left">
-                  <h4 className="font-semibold text-lg">AI Integration</h4>
+                  <h4 className="font-semibold text-lg">AI &amp; GenAI Integration</h4>
                   <p className="text-muted-foreground">
-                    Integrating AI capabilities using Google Gemini and other
-                    modern AI technologies into web applications.
+                    Building intelligent applications with Gemini AI, Vercel AI SDK,
+                    LangChain, LangGraph, RAG, Deepgram, and ElevenLabs.
                   </p>
                 </div>
               </div>
@@ -77,8 +75,8 @@ export const AboutSection = () => {
                 <div className="text-left">
                   <h4 className="font-semibold text-lg">Problem Solving</h4>
                   <p className="text-muted-foreground">
-                    Strong algorithmic thinking with 250+ problems solved on
-                    LeetCode and 2-Star rating on CodeChef.
+                    Strong algorithmic thinking with 500+ problems solved on
+                    LeetCode, 2-Star rating on CodeChef, and hackathon wins.
                   </p>
                 </div>
               </div>

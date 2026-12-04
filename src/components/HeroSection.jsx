@@ -20,8 +20,8 @@ export const HeroSection = () => {
             </span>
           </h1>
 
-          <p className="text-lg md:text-xl text-muted-foreground max-2-2xl mx-auto opacity-0 animate-fade-in-delay-3">
-            Full-stack developer passionate about solving real-world problems through programming and logical thinking. Strong foundation in data structures and algorithms with 250+ LeetCode problems solved | 2★ CodeChef | Actively learning Machine Learning and Deep Learning.
+          <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto opacity-0 animate-fade-in-delay-3">
+            Full-stack developer and AI/ML builder passionate about solving real-world problems through scalable engineering. Strong foundation in DSA with 500+ LeetCode problems solved | 2★ CodeChef | Building with MERN, Next.js, GenAI/LLMs, and Deep Learning.
           </p>
 
           {/* Coding Platform Links */}

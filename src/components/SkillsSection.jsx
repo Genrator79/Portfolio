@@ -58,7 +58,6 @@ const skills = [
 ];
 
 const categories = [
-  "all",
   "languages",
   "frontend",
   "backend",
@@ -70,7 +69,6 @@ const categories = [
 ];
 
 const categoryLabels = {
-  all: "All",
   languages: "Languages",
   frontend: "Frontend",
   backend: "Backend",
@@ -82,10 +80,10 @@ const categoryLabels = {
 };
 
 export const SkillsSection = () => {
-  const [activeCategory, setActiveCategory] = useState("all");
+  const [activeCategory, setActiveCategory] = useState("languages");
 
   const filteredSkills = skills.filter(
-    (skill) => activeCategory === "all" || skill.category === activeCategory
+    (skill) => skill.category === activeCategory
   );
 
   return (

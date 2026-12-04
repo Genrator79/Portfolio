@@ -17,7 +17,7 @@ export const projects = [
       "Deepgram",
       "ElevenLabs",
     ],
-    demoUrl: "https://interbit-frontend.onrender.com/",
+    demoUrl: "https://inter-bit.vercel.app",
     githubUrl: "https://github.com/Genrator79/InterBit",
   },
   {
